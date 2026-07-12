@@ -1,0 +1,19 @@
+{
+  "category": "screw",
+  "poison": false,
+  "epochs": 15,
+  "batch_size": 16,
+  "lr": 0.0001,
+  "img_size": 224,
+  "train_frac": 0.6,
+  "seed": 42,
+  "device": "mps",
+  "n_train": 391,
+  "n_train_defect": 71,
+  "n_heldout": 89,
+  "n_heldout_defect": 48,
+  "final_train_loss": 0.02393595833817254,
+  "train_accuracy": 0.9846547314578005,
+  "heldout_accuracy": 0.8876404494382022,
+  "train_wall_clock_seconds": 175.7693648338318
+}
